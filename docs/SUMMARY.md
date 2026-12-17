@@ -221,8 +221,11 @@
         - [SSRF, CORS, CSRF and smuggling](web-bugbounty/ssrf-cors-csrf-smuggling.md)
         - [APIs, GraphQL and file uploads](web-bugbounty/api-graphql-modern-web.md)
 - [Checklists](checklists-arsenal/index.md)
-    - Working checklists
+    - Category checklists
         - [Web and bug bounty checklist](checklists-arsenal/web-bugbounty-checklist.md)
+        - [API checklist](checklists-arsenal/api-checklist.md)
+        - [Mobile (Android & iOS) checklist](checklists-arsenal/mobile-checklist.md)
+        - [Thick client checklist](checklists-arsenal/thick-client-checklist.md)
         - [Internal and AD checklist](checklists-arsenal/internal-ad-checklist.md)
     - Tooling and reference
         - [Burp Suite and tooling](checklists-arsenal/burp-extensions-arsenal.md)

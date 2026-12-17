@@ -25,10 +25,18 @@ A checklist is a coverage control, not a substitute for judgment. It prevents th
 | **Prove** | Impact is demonstrated with the smallest safe evidence. | The affected boundary and business consequence are clear. |
 | **Close** | Test data and changes are removed and the client is notified. | Cleanup is verified and the report has an owner. |
 
-## Pages in this section
+## Checklists by category
 
-- **[Web and bug bounty checklist](web-bugbounty-checklist.md)** — coverage from reconnaissance through authentication, authorization, input handling, business logic, browser controls, APIs and reporting.
-- **[Internal and AD checklist](internal-ad-checklist.md)** — network position, identity graph, credential paths, ADCS/ACL, lateral movement, objectives and cleanup.
+Each checklist is ordered **basic → advanced**: the basic tier is the coverage every test of that kind needs, the intermediate tier needs more setup or several identities, and the advanced tier covers chains, protocol-level attacks and anything that can disrupt a target.
+
+- **[Web and bug bounty checklist](web-bugbounty-checklist.md)** — recon, authentication, authorization, injection, client-side, uploads, SSRF/CORS/CSRF, business logic and chaining.
+- **[API checklist](api-checklist.md)** — REST, GraphQL, gRPC, WebSocket and SOAP, mapped to the OWASP API Security Top 10.
+- **[Mobile (Android & iOS) checklist](mobile-checklist.md)** — traffic, storage, IPC, deep links, WebView, binary protections and backend abuse, with links to the Android deep-dives.
+- **[Thick client checklist](thick-client-checklist.md)** — desktop/fat-client: architecture, local storage, traffic, binary tampering, DLL/injection, IPC and memory.
+- **[Internal and AD checklist](internal-ad-checklist.md)** — network position, identity graph, credential paths, ADCS/ACL, lateral movement, domain dominance and cleanup.
+
+## Tooling and reference
+
 - **[Burp Suite and tooling](burp-extensions-arsenal.md)** — project setup, useful extensions, command-line tools and installation hygiene.
 - **[Reference index](security-reference-index.md)** — external offensive, defensive, cloud, OSINT and training resources.
 
