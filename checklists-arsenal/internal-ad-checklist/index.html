@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Interactive internal network and Active Directory penetration testing checklist from foothold to domain dominance">
+        <meta name="description" content="Interactive internal network and Active Directory penetration testing checklist from basic to advanced: discovery, enumeration, credential attacks, ADCS/ACL, lateral movement and domain dominance.">
       
       
         <meta name="author" content="0x3xp10i73r">
@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://0x3xp10i73r.github.io/offsec-vault/checklists-arsenal/internal-ad-checklist/">
       
       
-        <link rel="prev" href="../web-bugbounty-checklist/">
+        <link rel="prev" href="../thick-client-checklist/">
       
       
         <link rel="next" href="../burp-extensions-arsenal/">
@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -8494,6 +8494,12 @@
       
         
       
+        
+      
+        
+      
+        
+      
     
     
     
@@ -8512,7 +8518,7 @@
   <span class="md-ellipsis">
     
   
-    Working checklists
+    Category checklists
   
 
     
@@ -8528,7 +8534,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Working checklists
+    Category checklists
   
 
           </label>
@@ -8549,6 +8555,90 @@
     
   
     Web and bug bounty checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mobile-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mobile (Android & iOS) checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../thick-client-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Thick client checklist
   
 
     
@@ -8629,87 +8719,171 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#basic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#1-network-presence-discovery" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. Network Presence &amp; Discovery
+        1. Network presence &amp; discovery
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#2-unauthenticated-attacks" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-low-risk-unauthenticated-checks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Unauthenticated Attacks
+        2. Low-risk unauthenticated checks
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#3-authenticated-enumeration" class="md-nav__link">
+  <a href="#intermediate" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Authenticated Enumeration
+        Intermediate
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Intermediate">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3-active-unauthenticated-attacks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Active unauthenticated attacks
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#4-credential-attacks" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#4-authenticated-enumeration" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Credential Attacks
+        4. Authenticated enumeration
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#5-adcs-acl-escalation" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#5-credential-attacks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. ADCS &amp; ACL Escalation
+        5. Credential attacks
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#6-lateral-movement-pivoting" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#6-adcs-acl-escalation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6. Lateral Movement &amp; Pivoting
+        6. ADCS &amp; ACL escalation
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#7-domain-dominance-objectives" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#7-delegation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. Domain Dominance &amp; Objectives
+        7. Delegation
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#8-cleanup-reporting" class="md-nav__link">
+  <a href="#advanced" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8. Cleanup &amp; Reporting
+        Advanced
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#8-lateral-movement-pivoting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Lateral movement &amp; pivoting
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-domain-dominance-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Domain dominance &amp; objectives
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-trust-cross-forest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Trust &amp; cross-forest
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cleanup-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cleanup &amp; reporting
       
     </span>
   </a>
@@ -8911,87 +9085,171 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#basic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#1-network-presence-discovery" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. Network Presence &amp; Discovery
+        1. Network presence &amp; discovery
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#2-unauthenticated-attacks" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-low-risk-unauthenticated-checks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Unauthenticated Attacks
+        2. Low-risk unauthenticated checks
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#3-authenticated-enumeration" class="md-nav__link">
+  <a href="#intermediate" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Authenticated Enumeration
+        Intermediate
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Intermediate">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3-active-unauthenticated-attacks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Active unauthenticated attacks
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#4-credential-attacks" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#4-authenticated-enumeration" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Credential Attacks
+        4. Authenticated enumeration
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#5-adcs-acl-escalation" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#5-credential-attacks" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. ADCS &amp; ACL Escalation
+        5. Credential attacks
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#6-lateral-movement-pivoting" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#6-adcs-acl-escalation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6. Lateral Movement &amp; Pivoting
+        6. ADCS &amp; ACL escalation
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#7-domain-dominance-objectives" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#7-delegation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. Domain Dominance &amp; Objectives
+        7. Delegation
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#8-cleanup-reporting" class="md-nav__link">
+  <a href="#advanced" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8. Cleanup &amp; Reporting
+        Advanced
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#8-lateral-movement-pivoting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Lateral movement &amp; pivoting
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-domain-dominance-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Domain dominance &amp; objectives
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-trust-cross-forest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Trust &amp; cross-forest
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cleanup-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cleanup &amp; reporting
       
     </span>
   </a>
@@ -9070,50 +9328,54 @@
 <p>Move from network position to identity graph to one validated path. Read policy before spraying or coercing, keep every directory change reversible, and record blocked actions as control evidence.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">Keep a Parallel Detection Log</p>
-<p>For purple-team engagements, log next to each item: <code>timestamp | ATT&amp;CK ID | host | expected telemetry | detected?</code>. That single log is worth more than the screenshot dump.</p>
+<p class="admonition-title">Levels</p>
+<p><strong>Basic</strong> is discovery and safe enumeration that any engagement runs first. <strong>Intermediate</strong> is credential attacks and escalation that need care with lockout and noise. <strong>Advanced</strong> is domain dominance, trust attacks and persistence — high impact, so confirm scope and keep it reversible. For purple-team work, log next to each item: <code>timestamp | ATT&amp;CK ID | host | expected telemetry | detected?</code>.</p>
 </div>
 <hr />
-<h2 id="1-network-presence-discovery">1. Network Presence &amp; Discovery<a class="headerlink" href="#1-network-presence-discovery" title="Permanent link">&para;</a></h2>
+<h2 id="basic">Basic<a class="headerlink" href="#basic" title="Permanent link">&para;</a></h2>
+<h3 id="1-network-presence-discovery">1. Network presence &amp; discovery<a class="headerlink" href="#1-network-presence-discovery" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Confirm network position (internal, DMZ, VPN, cloud VPC)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identify local subnet, gateway, DNS servers, and domain via DHCP/DNS config</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identify local subnet, gateway, DNS servers and domain via DHCP/DNS config</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Ping sweep + ARP scan for live hosts (<code>nmap -sn</code>, <code>arp-scan</code>, <code>fping</code>)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Port scan live hosts (fast sweep → targeted service scan)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate listening UDP services (SNMP 161, DNS 53, IKE, NetBIOS)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identify non-AD infrastructure (NAS, printers, cameras, VoIP, OT/IoT)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Capture broadcast traffic to find hostnames, subnets, and other segments</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Capture broadcast traffic to find hostnames, subnets and other segments</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identify egress filtering (which outbound ports/protocols are allowed)</li>
 </ul>
-<h2 id="2-unauthenticated-attacks">2. Unauthenticated Attacks<a class="headerlink" href="#2-unauthenticated-attacks" title="Permanent link">&para;</a></h2>
+<h3 id="2-low-risk-unauthenticated-checks">2. Low-risk unauthenticated checks<a class="headerlink" href="#2-low-risk-unauthenticated-checks" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> LLMNR / NBT-NS / mDNS poisoning with Responder</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Capture and crack Net-NTLMv2 hashes (hashcat 5600)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check SMB signing across hosts; build a relay target list</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Relay NTLM to SMB / LDAP / ADCS / MSSQL / Exchange targets</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test SMB null sessions and guest access on all hosts</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test anonymous LDAP bind and RID cycling for username discovery</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test anonymous FTP / NFS exports / SMB shares for data exposure</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check SMB signing across hosts and build a relay target list</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate web apps and default-credential panels on the internal estate</li>
+</ul>
+<h2 id="intermediate">Intermediate<a class="headerlink" href="#intermediate" title="Permanent link">&para;</a></h2>
+<h3 id="3-active-unauthenticated-attacks">3. Active unauthenticated attacks<a class="headerlink" href="#3-active-unauthenticated-attacks" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> LLMNR / NBT-NS / mDNS poisoning with Responder. <strong>Read scope first — captures user hashes</strong></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Capture and crack Net-NTLMv2 hashes (hashcat 5600)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Relay NTLM to SMB / LDAP / ADCS / MSSQL / Exchange targets</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Coerce authentication (PetitPotam, PrinterBug, Coercer) to capture or relay</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check for ADIDNS wildcard injection / unauthenticated DNS updates</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test whether unauthenticated SMB share access yields creds or scripts</li>
 </ul>
-<h2 id="3-authenticated-enumeration">3. Authenticated Enumeration<a class="headerlink" href="#3-authenticated-enumeration" title="Permanent link">&para;</a></h2>
+<h3 id="4-authenticated-enumeration">4. Authenticated enumeration<a class="headerlink" href="#4-authenticated-enumeration" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Validate credentials and enumerate your effective rights</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Map domain users, groups, computers, and OUs (LDAP / NetExec)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Map domain users, groups, computers and OUs (LDAP / NetExec)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Read password policy and lockout policy BEFORE spraying</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Hunt passwords in <code>description</code>, <code>info</code>, <code>comment</code>, and script fields</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate SMB shares and spider them for credentials, configs, and scripts</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Hunt passwords in <code>description</code>, <code>info</code>, <code>comment</code> and script fields</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate SMB shares and spider them for credentials, configs and scripts</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Look for GPP <code>cPassword</code> in SYSVOL</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Read LAPS passwords where you have rights</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate service accounts and SPN-bearing accounts</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate DNS records and internal applications (ADIDNS dump)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate domain trusts and foreign principals with rights in this domain</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Run BloodHound collection (ACL, trusts, sessions, groups, DCOM/RDP/PSRemote)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Analyze BloodHound for the shortest path to Domain Admins / Tier 0</li>
 </ul>
-<h2 id="4-credential-attacks">4. Credential Attacks<a class="headerlink" href="#4-credential-attacks" title="Permanent link">&para;</a></h2>
+<h3 id="5-credential-attacks">5. Credential attacks<a class="headerlink" href="#5-credential-attacks" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> AS-REP Roast accounts without Kerberos pre-authentication</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Kerberoast service accounts with SPNs (request RC4 where possible)</li>
@@ -9122,11 +9384,9 @@
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test for password reuse between local admin accounts (host-to-host)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Extract local SAM/LSA secrets from any host you administer</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Dump LSASS / cached credentials on high-value hosts</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Search file shares, scripts, and config files for hardcoded credentials</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check for unconstrained delegation hosts and coerce a DC to them</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test constrained delegation (S4U2Self/S4U2Proxy) where applicable</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Search file shares, scripts and config files for hardcoded credentials</li>
 </ul>
-<h2 id="5-adcs-acl-escalation">5. ADCS &amp; ACL Escalation<a class="headerlink" href="#5-adcs-acl-escalation" title="Permanent link">&para;</a></h2>
+<h3 id="6-adcs-acl-escalation">6. ADCS &amp; ACL escalation<a class="headerlink" href="#6-adcs-acl-escalation" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate CAs and certificate templates (Certipy find)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check ESC1 (enrollee-supplied SAN) and request a DA certificate</li>
@@ -9134,45 +9394,55 @@
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check ESC4 (writable template) and modify it into an ESC1</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check ESC6 (EDITF_ATTRIBUTESUBJECTALTNAME2)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check ESC7 (ManageCA / ManageCertificates rights)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check ESC8 (HTTP enrollment endpoint) and relay a DC to get a certificate</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check ESC8 (HTTP enrollment endpoint) and relay a DC for a certificate</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Authenticate with obtained certificates via PKINIT for NT hashes</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate ACL edges: GenericAll, GenericWrite, WriteDacl, WriteOwner, AddMember</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Abuse ForceChangePassword / AddMember / AddSelf where present</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Deploy Shadow Credentials (msDS-KeyCredentialLink) on writable objects</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Perform RBCD where you can write the target's delegation attribute</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Grant yourself DCSync rights via WriteDacl on the domain object</li>
 </ul>
-<h2 id="6-lateral-movement-pivoting">6. Lateral Movement &amp; Pivoting<a class="headerlink" href="#6-lateral-movement-pivoting" title="Permanent link">&para;</a></h2>
+<h3 id="7-delegation">7. Delegation<a class="headerlink" href="#7-delegation" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check for unconstrained delegation hosts and coerce a DC to them</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test constrained delegation (S4U2Self/S4U2Proxy) where applicable</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Perform RBCD where you can write the target's delegation attribute</li>
+</ul>
+<h2 id="advanced">Advanced<a class="headerlink" href="#advanced" title="Permanent link">&para;</a></h2>
+<h3 id="8-lateral-movement-pivoting">8. Lateral movement &amp; pivoting<a class="headerlink" href="#8-lateral-movement-pivoting" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Pass-the-Hash across hosts with the same local admin password</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Pass-the-Ticket / Overpass-the-Hash with Kerberos</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Choose the least noisy remote execution method (WMIExec/WinRM over PsExec)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Establish a pivot (Ligolo-ng / Chisel / sshuttle) into new network segments</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Establish a pivot (Ligolo-ng / Chisel / sshuttle) into new segments</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Add internal routes / proxy chains and verify reachability</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate known-vulnerable software &amp; missing patches (Nessus / nmap NSE / Windows Update check)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate known-vulnerable software &amp; missing patches</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test MSSQL linked servers and <code>xp_cmdshell</code> across the estate</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identify hosts with Domain Admin sessions (BloodHound "HasSession")</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Credential-hunt on every newly compromised host (LSA, SAM, DPAPI, browser, history)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Credential-hunt on each newly compromised host (LSA, SAM, DPAPI, browser, history)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Document each hop (source → destination → credential → technique)</li>
 </ul>
-<h2 id="7-domain-dominance-objectives">7. Domain Dominance &amp; Objectives<a class="headerlink" href="#7-domain-dominance-objectives" title="Permanent link">&para;</a></h2>
+<h3 id="9-domain-dominance-objectives">9. Domain dominance &amp; objectives<a class="headerlink" href="#9-domain-dominance-objectives" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Grant yourself DCSync rights via WriteDacl on the domain object</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> DCSync with obtained replication rights (<code>secretsdump -just-dc</code>)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Extract NTDS.dit via VSS or remote RPC where DCSync is not possible</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Generate a Golden Ticket (and document the blast radius)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test whether krbtgt rotation would invalidate all forged tickets</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Escalate to the parent/root domain via SID History injection (if child domain)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Exploit ADCS CA takeover (ESC5/ESC7) for durable trust-level access</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Escalate to Exchange / M365 / Azure (hybrid identity, Entra Connect account)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Access the engagement's defined crown jewels with evidence (screenshots + hashes of files)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test critical vulnerability condition (e.g., Domain Admin count, GPO push) only if in scope</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Access the engagement's defined crown jewels with evidence</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test the critical condition (e.g. Domain Admin count, GPO push) only if in scope</li>
 </ul>
-<h2 id="8-cleanup-reporting">8. Cleanup &amp; Reporting<a class="headerlink" href="#8-cleanup-reporting" title="Permanent link">&para;</a></h2>
+<h3 id="10-trust-cross-forest">10. Trust &amp; cross-forest<a class="headerlink" href="#10-trust-cross-forest" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Remove machine accounts you created (e.g., <code>PWNED$</code>)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Escalate to the parent/root domain via SID History injection (child domain)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Exploit ADCS CA takeover (ESC5/ESC7) for durable trust-level access</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate and abuse inbound/outbound forest trusts</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Escalate to Exchange / M365 / Azure (hybrid identity, Entra Connect account)</li>
+</ul>
+<h2 id="cleanup-reporting">Cleanup &amp; reporting<a class="headerlink" href="#cleanup-reporting" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Remove machine accounts you created (e.g. <code>PWNED$</code>)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Remove RBCD / ACL / KeyCredential changes you introduced</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Delete scheduled tasks, services, and dropped binaries on every host</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Remove persistence (Golden Ticket evidence is fine; live backdoors are not)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Delete scheduled tasks, services and dropped binaries on every host</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Remove persistence (live backdoors; forged-ticket evidence can stay documented)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Confirm with the client if krbtgt rotation is required (and document it)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Provide the IOC list to the blue team (IPs, domains, hashes, filenames, tools)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Report with remediation priority: quick wins vs. structural changes</li>
@@ -9220,7 +9490,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../web-bugbounty-checklist/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Web and bug bounty checklist">
+          <a href="../thick-client-checklist/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Thick client checklist">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -9230,7 +9500,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Web and bug bounty checklist
+                Thick client checklist
               </div>
             </div>
           </a>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Interactive web application penetration testing checklist covering recon, auth, authorization, injection, logic, and client-side testing">
+        <meta name="description" content="Interactive web application penetration testing checklist from basic to advanced: recon, auth, authorization, injection, logic, client-side, APIs and reporting.">
       
       
         <meta name="author" content="0x3xp10i73r">
@@ -18,14 +18,14 @@
         <link rel="prev" href="../">
       
       
-        <link rel="next" href="../internal-ad-checklist/">
+        <link rel="next" href="../api-checklist/">
       
       
         
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -8494,6 +8494,12 @@
       
         
       
+        
+      
+        
+      
+        
+      
     
     
     
@@ -8512,7 +8518,7 @@
   <span class="md-ellipsis">
     
   
-    Working checklists
+    Category checklists
   
 
     
@@ -8528,7 +8534,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Working checklists
+    Category checklists
   
 
           </label>
@@ -8601,109 +8607,226 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#basic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#1-reconnaissance-mapping" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. Reconnaissance &amp; Mapping
+        1. Reconnaissance &amp; mapping
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#2-authentication" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-configuration-transport" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Authentication
+        2. Configuration &amp; transport
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#3-authorization-access-control" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#3-authentication-basics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Authorization &amp; Access Control
+        3. Authentication basics
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#4-injection-input-validation" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#4-authorization-basics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Injection &amp; Input Validation
+        4. Authorization basics
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#5-ssrf-cors-csrf-request-smuggling" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#5-basic-input-validation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. SSRF, CORS, CSRF &amp; Request Smuggling
+        5. Basic input validation
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#6-business-logic-race-conditions" class="md-nav__link">
+  <a href="#intermediate" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6. Business Logic &amp; Race Conditions
+        Intermediate
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Intermediate">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#6-authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Authentication
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#7-client-side-browser" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#7-authorization-access-control" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. Client-Side &amp; Browser
+        7. Authorization &amp; access control
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#8-files-uploads-downloads" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#8-injection-input-handling" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8. Files, Uploads &amp; Downloads
+        8. Injection &amp; input handling
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#9-apis-infrastructure" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#9-client-side-browser" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9. APIs &amp; Infrastructure
+        9. Client-side &amp; browser
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#10-reporting-wrap-up" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#10-files-uploads-downloads" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10. Reporting &amp; Wrap-Up
+        10. Files, uploads &amp; downloads
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-ssrf-cors-csrf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. SSRF, CORS &amp; CSRF
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#12-business-logic-race-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Business logic &amp; race conditions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-advanced-protocol-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Advanced protocol &amp; infrastructure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-advanced-client-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Advanced client-side
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-chaining" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Chaining
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reporting-wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reporting &amp; wrap-up
       
     </span>
   </a>
@@ -8714,6 +8837,90 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mobile-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mobile (Android & iOS) checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../thick-client-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Thick client checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -8933,109 +9140,226 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#basic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#1-reconnaissance-mapping" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. Reconnaissance &amp; Mapping
+        1. Reconnaissance &amp; mapping
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#2-authentication" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#2-configuration-transport" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Authentication
+        2. Configuration &amp; transport
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#3-authorization-access-control" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#3-authentication-basics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Authorization &amp; Access Control
+        3. Authentication basics
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#4-injection-input-validation" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#4-authorization-basics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Injection &amp; Input Validation
+        4. Authorization basics
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#5-ssrf-cors-csrf-request-smuggling" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#5-basic-input-validation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. SSRF, CORS, CSRF &amp; Request Smuggling
+        5. Basic input validation
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#6-business-logic-race-conditions" class="md-nav__link">
+  <a href="#intermediate" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6. Business Logic &amp; Race Conditions
+        Intermediate
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Intermediate">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#6-authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Authentication
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#7-client-side-browser" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#7-authorization-access-control" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. Client-Side &amp; Browser
+        7. Authorization &amp; access control
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#8-files-uploads-downloads" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#8-injection-input-handling" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8. Files, Uploads &amp; Downloads
+        8. Injection &amp; input handling
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#9-apis-infrastructure" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#9-client-side-browser" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9. APIs &amp; Infrastructure
+        9. Client-side &amp; browser
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#10-reporting-wrap-up" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#10-files-uploads-downloads" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10. Reporting &amp; Wrap-Up
+        10. Files, uploads &amp; downloads
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-ssrf-cors-csrf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. SSRF, CORS &amp; CSRF
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#12-business-logic-race-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Business logic &amp; race conditions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-advanced-protocol-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Advanced protocol &amp; infrastructure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-advanced-client-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Advanced client-side
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-chaining" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Chaining
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reporting-wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reporting &amp; wrap-up
       
     </span>
   </a>
@@ -9114,133 +9438,157 @@
 <p>Check an item only after recording the identity, target, test, result and evidence reference. The checklist organizes coverage; the deep-dive pages explain how to reason about a result and when to stop.</p>
 </div>
 <div class="admonition tip">
-<p class="admonition-title">How to Use</p>
-<p>Tick items as you go — progress is saved in your browser. Use <code>/</code> to search for a specific technique, and pair this checklist with the deep-dive playbooks in the <strong>Web &amp; Bug Bounty</strong> section.</p>
+<p class="admonition-title">Levels</p>
+<p><strong>Basic</strong> is the coverage every web test needs and is safe to run almost anywhere. <strong>Intermediate</strong> needs more than one account, careful comparison, or a bypass. <strong>Advanced</strong> covers chains, protocol-level attacks and anything that can affect other users — confirm scope before those. Tick items as you go; progress is saved in your browser.</p>
 </div>
 <hr />
-<h2 id="1-reconnaissance-mapping">1. Reconnaissance &amp; Mapping<a class="headerlink" href="#1-reconnaissance-mapping" title="Permanent link">&para;</a></h2>
+<h2 id="basic">Basic<a class="headerlink" href="#basic" title="Permanent link">&para;</a></h2>
+<h3 id="1-reconnaissance-mapping">1. Reconnaissance &amp; mapping<a class="headerlink" href="#1-reconnaissance-mapping" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate subdomains (passive + active) and resolve live hosts</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Probe ports &amp; services; identify all web-facing services</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Fingerprint technology stack (frameworks, servers, CDN, WAF)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Discover directories, files, and backups (ffuf / feroxbuster)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Fuzz Virtual Hosts for internal dashboards</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Fingerprint the technology stack (frameworks, servers, CDN, WAF)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Discover directories, files and backups (<code>ffuf</code> / <code>feroxbuster</code>)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Crawl the application with an authenticated session (Katana / Burp Spider)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Extract endpoints &amp; secrets from JavaScript bundles and source maps</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Check for exposed <code>.git</code>, <code>.svn</code>, <code>.env</code>, <code>actuator</code>, <code>swagger</code>, <code>phpinfo</code></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate API versions (v1/v2/beta/internal/mobile) and compare authz</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test for subdomain takeover on dangling CNAMEs</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Review the mobile app for hidden API endpoints (APK/IPA strings)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate API versions (v1/v2/beta/internal/mobile)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Identify all third-party integrations (S3, Firebase, Stripe, analytics, SSO)</li>
 </ul>
-<h2 id="2-authentication">2. Authentication<a class="headerlink" href="#2-authentication" title="Permanent link">&para;</a></h2>
+<h3 id="2-configuration-transport">2. Configuration &amp; transport<a class="headerlink" href="#2-configuration-transport" title="Permanent link">&para;</a></h3>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test username/email enumeration on login, register, and reset endpoints</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test password policy &amp; brute-force protection (account lockout, rate limits)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test default credentials on all admin/management interfaces</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> HTTP security headers present (HSTS, CSP, X-Content-Type-Options, Referrer-Policy)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> TLS configuration checked (weak ciphers, certificate issues, old protocols)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Cookie flags set on all sessions (Secure, HttpOnly, SameSite)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Error handling does not leak stack traces or internal paths</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Default credentials fail on all admin/management interfaces</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Directory listing and backup/temp files are not exposed</li>
+</ul>
+<h3 id="3-authentication-basics">3. Authentication basics<a class="headerlink" href="#3-authentication-basics" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test username/email enumeration on login, register and reset endpoints</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test password policy and brute-force protection (lockout, rate limits)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test session fixation and session invalidation on logout / password change</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test remember-me and long-lived token behaviour after revocation</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test that protected pages are not reachable without a session</li>
+</ul>
+<h3 id="4-authorization-basics">4. Authorization basics<a class="headerlink" href="#4-authorization-basics" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate all object identifiers (numeric, UUID, base64, hashed, slugs)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test forced browsing to admin/privileged functionality</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test IDOR horizontally (same role, different user)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test that server-side checks match client-side hidden/disabled controls</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test file/attachment access is scoped to the owner</li>
+</ul>
+<h3 id="5-basic-input-validation">5. Basic input validation<a class="headerlink" href="#5-basic-input-validation" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reflected XSS in every reflection context (HTML, attribute, JS, URL)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Stored XSS in all persisted fields (including admin-only views)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SQLi: boolean, error and time-based on the obvious parameters</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Open redirect on all redirect/return parameters</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Path traversal in file/download parameters</li>
+</ul>
+<h2 id="intermediate">Intermediate<a class="headerlink" href="#intermediate" title="Permanent link">&para;</a></h2>
+<h3 id="6-authentication">6. Authentication<a class="headerlink" href="#6-authentication" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-bugbounty/auth-ato-oauth-jwt/">Account takeover, OAuth &amp; JWT</a></p>
+<ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test password reset: host header poisoning, token leakage, token reuse, weak tokens</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test pre-account takeover via unverified email + SSO linking</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test email/MFA change flows for missing re-authentication</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test session fixation, session invalidation on logout/password change</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test remember-me and long-lived token behavior after revocation</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test JWT: alg=none, key confusion, weak secret, kid/jku injection, claim tampering</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test OAuth: redirect_uri bypass, state CSRF, code leak, PKCE downgrade</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test 2FA/OTP bypass: response manipulation, brute force, reuse, missing enforcement</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test API keys: scope, expiry, rotation, leakage in logs/URLs/JS</li>
 </ul>
-<h2 id="3-authorization-access-control">3. Authorization &amp; Access Control<a class="headerlink" href="#3-authorization-access-control" title="Permanent link">&para;</a></h2>
+<h3 id="7-authorization-access-control">7. Authorization &amp; access control<a class="headerlink" href="#7-authorization-access-control" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-bugbounty/access-control-idor-race/">Access control, IDOR &amp; race conditions</a></p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate all object identifiers (numeric, UUID, base64, hashed, slugs)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test IDOR/BOLA horizontally (same role, different user) and vertically (lower → higher role)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test IDOR on every HTTP method (GET/POST/PUT/PATCH/DELETE)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test IDOR/BOLA vertically (lower → higher role) and on every method (GET/POST/PUT/PATCH/DELETE)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test multi-tenant boundaries (X-Org-Id, tenant params, org switching)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test forced browsing to admin/privileged functionality</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test 403/401 bypasses: path obfuscation, header spoofing, method tampering</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test mass assignment on create/update endpoints (role, is_admin, verified, balance)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test authorization on exports, reports, PDFs and bulk endpoints</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test GraphQL: introspection, node() IDOR, field suggestions, hidden mutations</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test authorization on exports, reports, PDFs, and bulk endpoints</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test that server-side validation matches client-side hidden/disabled controls</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test file/attachment access is scoped to the owner's tenant</li>
 </ul>
-<h2 id="4-injection-input-validation">4. Injection &amp; Input Validation<a class="headerlink" href="#4-injection-input-validation" title="Permanent link">&para;</a></h2>
+<h3 id="8-injection-input-handling">8. Injection &amp; input handling<a class="headerlink" href="#8-injection-input-handling" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-bugbounty/injection-attacks/">Injection attacks</a></p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SQLi: boolean, error, time-based, and out-of-band on all parameters</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SQLi: out-of-band and second-order on all parameters, headers and cookies</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> NoSQLi: <code>$ne</code>, <code>$gt</code>, <code>$regex</code>, <code>$where</code> in JSON and query params</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSTI: polyglot detection on all reflected/templated fields and email/PDF generators</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> XXE: XML endpoints, SVGs, DOCX/XLSX uploads, SSO/SAML responses</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> OS command injection (incl. argument injection and blind time-based)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSTI: polyglot detection on reflected/templated fields and email/PDF generators</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> OS command injection (including argument injection and blind time-based)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> LDAP / XPath / IMAP / SMTP header injection</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CRLF injection leading to response splitting, header injection, cache poisoning</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Log injection / log forging (rendered in admin panels → blind XSS)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Deserialization endpoints (Java/PHP/.NET/Python) and gadget chains</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Server-side JavaScript / expression injection in rules/automation features</li>
 </ul>
-<h2 id="5-ssrf-cors-csrf-request-smuggling">5. SSRF, CORS, CSRF &amp; Request Smuggling<a class="headerlink" href="#5-ssrf-cors-csrf-request-smuggling" title="Permanent link">&para;</a></h2>
+<h3 id="9-client-side-browser">9. Client-side &amp; browser<a class="headerlink" href="#9-client-side-browser" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-bugbounty/xss-csp-client-side/">XSS, CSP &amp; client-side</a></p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSRF on URL/webhook/import/render parameters (in-band + blind via Collaborator)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSRF filter bypasses (IP encoding, redirects, DNS rebinding, IPv6)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Cloud metadata access (AWS IMDSv1/v2, GCP, Azure, DigitalOcean)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CORS: reflected origin with credentials, null origin, regex bypass, subdomain trust</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CSRF: token presence/validation, SameSite behavior, method override, JSON CSRF</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> HTTP request smuggling (CL.TE, TE.CL, TE.TE, H2.CL/H2.TE) if a front-end proxy exists</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Web cache poisoning / deception (unkeyed headers, unkeyed query params)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Open redirect (all params) — and chain it into OAuth/SSRF/CSRF</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Host header injection (password reset, cache, routing, absolute URLs)</li>
-</ul>
-<h2 id="6-business-logic-race-conditions">6. Business Logic &amp; Race Conditions<a class="headerlink" href="#6-business-logic-race-conditions" title="Permanent link">&para;</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test negative/zero/huge quantities and amounts (price manipulation)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test multi-step flows: skip steps, replay steps, reorder steps</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test coupon/gift-card/referral abuse and stacking</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test trial/subscription abuse (re-register, change email, cancel race)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test limit overrun with the HTTP/2 single-packet attack (coupons, withdrawals, votes)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test OTP/quota/attempt counters under parallel requests</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test refund, transfer, and cancellation logic for state confusion</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test currency/rounding/decimal precision handling</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test role/plan upgrade downgrade paths for privilege retention</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test "invite" flows for seat-limit and role-escalation bypasses</li>
-</ul>
-<h2 id="7-client-side-browser">7. Client-Side &amp; Browser<a class="headerlink" href="#7-client-side-browser" title="Permanent link">&para;</a></h2>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reflected XSS in every reflection context (HTML, attribute, JS, URL)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Stored XSS in all persisted fields (including admin-only views)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Blind XSS in support tickets, user-agent, referer, filenames, EXIF</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> DOM XSS: <code>innerHTML</code>, <code>eval</code>, <code>document.write</code>, <code>location</code> sinks</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> DOM Clobbering and client-side prototype pollution</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> postMessage: missing origin checks, sensitive data leakage, wildcard targetOrigin</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CSP analysis and bypass (JSONP, whitelisted CDN gadgets, base-uri, nonce reuse)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Clickjacking (X-Frame-Options / CSP frame-ancestors missing + sensitive actions)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Clickjacking (missing X-Frame-Options / frame-ancestors + sensitive actions)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tabnabbing (<code>target="_blank"</code> without <code>rel="noopener"</code>) on sensitive flows</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reverse tabnabbing on password reset / OAuth pages (Referer token leak)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Clipboard / pastejacking and drag-and-drop injection issues</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CSP analysis and basic bypass (JSONP, whitelisted CDN gadgets, nonce reuse)</li>
 </ul>
-<h2 id="8-files-uploads-downloads">8. Files, Uploads &amp; Downloads<a class="headerlink" href="#8-files-uploads-downloads" title="Permanent link">&para;</a></h2>
+<h3 id="10-files-uploads-downloads">10. Files, uploads &amp; downloads<a class="headerlink" href="#10-files-uploads-downloads" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-application-pentesting/file-upload/">File upload</a></p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Extension &amp; content-type bypass on upload (<code>.php.jpg</code>, <code>%00</code>, double extension)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Extension &amp; content-type bypass (<code>.php.jpg</code>, <code>%00</code>, double extension)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SVG/HTML upload → stored XSS on the app or a CDN domain</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> XXE via DOCX/XLSX/SVG/PDF upload</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Path traversal in filename handling and download endpoints</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Zip Slip / archive extraction path traversal</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Image processing abuse (ImageTragick, Ghostscript, DoS via large images)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSRF via remote file import / "import from URL"</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Filename reflected in response headers (header injection, CRLF)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Access control on uploaded file URLs (guessable vs. signed URLs)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Access control on uploaded file URLs (guessable vs. signed)</li>
 </ul>
-<h2 id="9-apis-infrastructure">9. APIs &amp; Infrastructure<a class="headerlink" href="#9-apis-infrastructure" title="Permanent link">&para;</a></h2>
+<h3 id="11-ssrf-cors-csrf">11. SSRF, CORS &amp; CSRF<a class="headerlink" href="#11-ssrf-cors-csrf" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-bugbounty/ssrf-cors-csrf-smuggling/">SSRF, CORS, CSRF &amp; smuggling</a></p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Enumerate all API endpoints and HTTP methods (OPTIONS)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test rate limiting per endpoint, per token, and per IP (and bypass via headers/rotation)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test pagination limits and unbounded resource consumption</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test error handling for verbose stack traces / internal paths</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test HTTP security headers (HSTS, CSP, X-Content-Type-Options, Referrer-Policy)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test TLS configuration (weak ciphers, certificate issues, old protocols)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test debug/health/metrics endpoints for internal data exposure</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test WebSocket handshake for origin validation and message-level authz</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test GraphQL batching/aliasing for rate-limit and 2FA brute-force bypass</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test cookie flags (Secure, HttpOnly, SameSite) on all sessions</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test for account enumeration differences (timing, response length, status codes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSRF on URL/webhook/import/render parameters (in-band + blind via Collaborator)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SSRF filter bypasses (IP encoding, redirects, DNS rebinding, IPv6)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CORS: reflected origin with credentials, null origin, regex bypass, subdomain trust</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> CSRF: token presence/validation, SameSite behaviour, method override, JSON CSRF</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Host header injection (password reset, cache, routing, absolute URLs)</li>
 </ul>
-<h2 id="10-reporting-wrap-up">10. Reporting &amp; Wrap-Up<a class="headerlink" href="#10-reporting-wrap-up" title="Permanent link">&para;</a></h2>
+<h2 id="advanced">Advanced<a class="headerlink" href="#advanced" title="Permanent link">&para;</a></h2>
+<h3 id="12-business-logic-race-conditions">12. Business logic &amp; race conditions<a class="headerlink" href="#12-business-logic-race-conditions" title="Permanent link">&para;</a></h3>
+<p>Notes: <a href="../../web-application-pentesting/race-conditions/">Race conditions</a></p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Negative/zero/huge quantities and amounts (price manipulation)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Multi-step flows: skip steps, replay steps, reorder steps</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Coupon/gift-card/referral abuse and stacking</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Trial/subscription abuse (re-register, change email, cancel race)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Limit overrun with the HTTP/2 single-packet attack (coupons, withdrawals, votes)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> OTP/quota/attempt counters under parallel requests</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Refund, transfer and cancellation logic for state confusion</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Currency/rounding/decimal precision handling</li>
+</ul>
+<h3 id="13-advanced-protocol-infrastructure">13. Advanced protocol &amp; infrastructure<a class="headerlink" href="#13-advanced-protocol-infrastructure" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> HTTP request smuggling (CL.TE, TE.CL, TE.TE, H2.CL/H2.TE) if a front-end proxy exists. <strong>Can affect other users</strong></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Web cache poisoning / deception (unkeyed headers, unkeyed query params). <strong>Can affect other users</strong></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> WebSocket handshake for origin validation and message-level authz</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> GraphQL batching/aliasing for rate-limit and 2FA brute-force bypass</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Subdomain takeover on dangling CNAMEs</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Cloud metadata access via SSRF (AWS IMDSv1/v2, GCP, Azure, DigitalOcean)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Rate-limit bypass via headers, rotation, batching and version downgrade</li>
+</ul>
+<h3 id="14-advanced-client-side">14. Advanced client-side<a class="headerlink" href="#14-advanced-client-side" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> DOM Clobbering and client-side prototype pollution</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Advanced CSP bypass (base-uri, dangling markup, script gadgets in trusted libs)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reverse tabnabbing on password reset / OAuth pages (Referer token leak)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Clipboard / pastejacking and drag-and-drop injection</li>
+</ul>
+<h3 id="15-chaining">15. Chaining<a class="headerlink" href="#15-chaining" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Chain open redirect into OAuth/SSRF/CSRF</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Chain self-XSS with CSRF or login/logout flaws into exploitable XSS</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Chain IDOR + leaked identifier into full account access</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Chain SSRF + metadata into cloud credential theft</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Chain mass assignment + a privileged function into privilege escalation</li>
+</ul>
+<h2 id="reporting-wrap-up">Reporting &amp; wrap-up<a class="headerlink" href="#reporting-wrap-up" title="Permanent link">&para;</a></h2>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Every finding has a reproducible PoC (raw request/response or exact steps)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Impact is expressed in business terms (data, money, users, compliance)</li>
@@ -9248,7 +9596,7 @@
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Remediation is specific and actionable (code-level where possible)</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Test data created during the engagement is cleaned up or reported</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Screenshots/evidence are timestamped and stored in the report folder</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> A summary of coverage (what was tested and what was NOT) is included</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> A coverage summary (what was tested and what was NOT) is included</li>
 </ul>
 
 
@@ -9308,13 +9656,13 @@
         
         
           
-          <a href="../internal-ad-checklist/" class="md-footer__link md-footer__link--next" aria-label="Next: Internal and AD checklist">
+          <a href="../api-checklist/" class="md-footer__link md-footer__link--next" aria-label="Next: API checklist">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Internal and AD checklist
+                API checklist
               </div>
             </div>
             <div class="md-footer__button md-icon">

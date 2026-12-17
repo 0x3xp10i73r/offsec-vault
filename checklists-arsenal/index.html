@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -8492,6 +8492,12 @@
       
         
       
+        
+      
+        
+      
+        
+      
     
     
     
@@ -8510,7 +8516,7 @@
   <span class="md-ellipsis">
     
   
-    Working checklists
+    Category checklists
   
 
     
@@ -8526,7 +8532,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Working checklists
+    Category checklists
   
 
           </label>
@@ -8547,6 +8553,90 @@
     
   
     Web and bug bounty checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="api-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mobile-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mobile (Android & iOS) checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="thick-client-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Thick client checklist
   
 
     
@@ -8785,10 +8875,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pages-in-this-section" class="md-nav__link">
+  <a href="#checklists-by-category" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Pages in this section
+        Checklists by category
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tooling-and-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tooling and reference
       
     </span>
   </a>
@@ -8926,10 +9027,17 @@
 </tr>
 </tbody>
 </table>
-<h2 id="pages-in-this-section">Pages in this section<a class="headerlink" href="#pages-in-this-section" title="Permanent link">&para;</a></h2>
+<h2 id="checklists-by-category">Checklists by category<a class="headerlink" href="#checklists-by-category" title="Permanent link">&para;</a></h2>
+<p>Each checklist is ordered <strong>basic → advanced</strong>: the basic tier is the coverage every test of that kind needs, the intermediate tier needs more setup or several identities, and the advanced tier covers chains, protocol-level attacks and anything that can disrupt a target.</p>
 <ul>
-<li><strong><a href="web-bugbounty-checklist/">Web and bug bounty checklist</a></strong> — coverage from reconnaissance through authentication, authorization, input handling, business logic, browser controls, APIs and reporting.</li>
-<li><strong><a href="internal-ad-checklist/">Internal and AD checklist</a></strong> — network position, identity graph, credential paths, ADCS/ACL, lateral movement, objectives and cleanup.</li>
+<li><strong><a href="web-bugbounty-checklist/">Web and bug bounty checklist</a></strong> — recon, authentication, authorization, injection, client-side, uploads, SSRF/CORS/CSRF, business logic and chaining.</li>
+<li><strong><a href="api-checklist/">API checklist</a></strong> — REST, GraphQL, gRPC, WebSocket and SOAP, mapped to the OWASP API Security Top 10.</li>
+<li><strong><a href="mobile-checklist/">Mobile (Android &amp; iOS) checklist</a></strong> — traffic, storage, IPC, deep links, WebView, binary protections and backend abuse, with links to the Android deep-dives.</li>
+<li><strong><a href="thick-client-checklist/">Thick client checklist</a></strong> — desktop/fat-client: architecture, local storage, traffic, binary tampering, DLL/injection, IPC and memory.</li>
+<li><strong><a href="internal-ad-checklist/">Internal and AD checklist</a></strong> — network position, identity graph, credential paths, ADCS/ACL, lateral movement, domain dominance and cleanup.</li>
+</ul>
+<h2 id="tooling-and-reference">Tooling and reference<a class="headerlink" href="#tooling-and-reference" title="Permanent link">&para;</a></h2>
+<ul>
 <li><strong><a href="burp-extensions-arsenal/">Burp Suite and tooling</a></strong> — project setup, useful extensions, command-line tools and installation hygiene.</li>
 <li><strong><a href="security-reference-index/">Reference index</a></strong> — external offensive, defensive, cloud, OSINT and training resources.</li>
 </ul>
